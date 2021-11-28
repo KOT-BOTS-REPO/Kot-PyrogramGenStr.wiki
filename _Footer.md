@@ -1,0 +1,1 @@
+resources/KOT_BOTS-source.svg
